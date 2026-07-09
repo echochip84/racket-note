@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>테니스 라켓 그립 사이즈 추천 계산기 — L0~L5</title>
+  <meta name="description" content="손 치수(cm)를 입력하면 테니스 라켓 그립 사이즈(L0~L5)를 추천합니다. 자로 측정하는 방법과 인치·mm 환산까지 함께 안내합니다.">
+  <link rel="canonical" href="https://__DOMAIN__/grip-size/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="테니스 그립 사이즈 추천 계산기 — 라켓노트">
+  <meta property="og:description" content="손 치수로 L0~L5 그립 사이즈를 추천합니다.">
+  <meta property="og:image" content="https://__DOMAIN__/assets/img/og-image.png">
+  <meta property="og:url" content="https://__DOMAIN__/grip-size/">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org", "@type": "WebApplication",
+    "name": "테니스 그립 사이즈 추천 계산기", "url": "https://__DOMAIN__/grip-size/",
+    "applicationCategory": "SportsApplication", "operatingSystem": "All",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+    "description": "손 치수(cm)로 테니스 라켓 그립 사이즈(L0~L5)를 추천하는 무료 도구"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org", "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "손 치수는 어떻게 재나요?", "acceptedAnswer": { "@type": "Answer", "text": "손바닥을 편 상태에서 손바닥 아래쪽 가로 손금(손목과 가까운 굵은 가로선)부터 약지(넷째손가락) 끝까지의 직선 거리를 자로 측정합니다. 이 거리(cm)가 그대로 그립 원둘레에 대응합니다." } },
+      { "@type": "Question", "name": "두 사이즈 사이에 걸치면 어떤 걸 골라야 하나요?", "acceptedAnswer": { "@type": "Answer", "text": "작은 쪽을 선택하는 것이 일반적입니다. 그립이 작으면 오버그립을 감아 쉽게 키울 수 있지만, 큰 그립을 줄이려면 전문적인 개조가 필요해 되돌리기 어렵기 때문입니다." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+  <header class="site-header">
+    <div class="inner">
+      <a class="logo" href="/">라켓노트</a>
+      <nav class="gnb" aria-label="주요 메뉴">
+        <ul>
+          <li><a href="/">스트링 텐션</a></li>
+          <li><a href="/string-life/">교체 주기</a></li>
+          <li><a href="/grip-size/" aria-current="page">그립 사이즈</a></li>
+          <li><a href="/racket-guide/">라켓 가이드</a></li>
+          <li><a href="/about/">소개</a></li>
+          <li><a href="/contact/">문의</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <article>
+      <div class="container-wide page-head">
+        <h1>테니스 라켓 그립 사이즈 추천 계산기</h1>
+        <p class="last-updated">최종 수정: 2026년 7월 10일</p>
+
+        <div class="tldr-box">
+          <p><strong>요약:</strong> 손바닥 아래 가로선부터 약지 끝까지 길이(cm)를 재면 그립 사이즈(L0~L5)를 바로 알 수 있습니다. 평균 성인 남성은 L3(4⅜인치), 여성은 L2(4¼인치) 안팎입니다.</p>
+        </div>
+
+        <div class="stats-row" aria-label="핵심 기준">
+          <div class="stat-tile"><span class="k">L0</span><span class="v">4인치</span><span class="s">101.6mm, 가장 작은 사이즈</span></div>
+          <div class="stat-tile"><span class="k">L3</span><span class="v">4⅜인치</span><span class="s">111.1mm, 성인 남성 평균</span></div>
+          <div class="stat-tile"><span class="k">L5</span><span class="v">4⅝인치</span><span class="s">117.5mm, 가장 큰 사이즈</span></div>
+          <div class="stat-tile"><span class="k">간격</span><span class="v">⅛인치</span><span class="s">등급 사이 3.2mm씩 차이</span></div>
+        </div>
+      </div>
+
+      <div class="container-wide">
+        <section id="calculator" aria-labelledby="calc-heading">
+          <h2 id="calc-heading" style="margin-top:0">지금 바로 계산해보기</h2>
+          <div class="calc-layout">
+          <form id="calc-form" class="calc-card" data-calc="grip-size" data-auto="true" novalidate>
+            <div class="field">
+              <label for="handLength">손 치수 (손바닥 아래 가로선~약지 끝) <span class="req" aria-hidden="true">*</span></label>
+              <div class="input-wrap">
+                <input type="text" id="handLength" name="handLength" inputmode="decimal" value="10.8"
+                       data-min="8" data-max="14"
+                       data-msg-range="손 치수는 8~14cm 사이로 입력해 주세요"
+                       aria-describedby="handLength-help" required>
+                <span class="suffix">cm</span>
+              </div>
+              <span id="handLength-help" class="help-text">자를 손바닥 굵은 가로선에 대고 넷째손가락(약지) 끝까지 재세요</span>
+              <span class="error-text" role="alert"></span>
+            </div>
+          </form>
+
+          <div id="result" class="result-card" aria-live="polite">
+            <span class="result-warning" style="display:none"></span>
+            <p class="result-label">추천 그립 사이즈</p>
+            <p class="result-main" id="r-main">L2</p>
+            <p class="result-context" id="r-context">측정값 10.8cm은 원둘레 4.25인치(108.0mm)에 해당하는 L2 등급입니다.</p>
+            <hr>
+            <div class="table-wrap">
+              <table>
+                <tbody>
+                  <tr><td>측정값</td><td class="num" id="d-measured">10.8cm</td></tr>
+                  <tr><td>인치 환산</td><td class="num" id="d-inches">4.25인치</td></tr>
+                  <tr><td>mm 환산</td><td class="num" id="d-mm">108.0mm</td></tr>
+                  <tr class="total-row"><td>추천 등급</td><td class="num" id="d-grade">L2</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="result-assumption">가정: 두 등급 사이에 걸치면 작은 쪽을 표시합니다(오버그립으로 키우는 보정은 쉬워도 줄이는 보정은 어렵기 때문). 실제 매장에서 직접 쥐어보고 최종 확인하시길 권합니다.</p>
+            <div class="result-actions">
+              <button type="button" class="btn btn-outline btn-sm" id="btn-share">결과 링크 복사</button>
+              <button type="button" class="btn btn-outline btn-sm" id="btn-copy">내역 복사</button>
+            </div>
+            <p class="print-meta">라켓노트 · https://__DOMAIN__ · 경험칙 기반 추천</p>
+          </div>
+          </div>
+        </section>
+
+        <section id="quick-table" aria-labelledby="qt-heading">
+          <h2 id="qt-heading">그립 사이즈 조견표</h2>
+          <p>표 헤더를 클릭하면 해당 열 기준으로 정렬됩니다.</p>
+          <div class="table-wrap">
+            <table class="sortable">
+              <thead><tr><th>등급</th><th class="num">인치</th><th class="num">mm</th><th class="num">최소 측정값(cm)</th></tr></thead>
+              <tbody>
+                <tr><td>L0</td><td class="num">4.000</td><td class="num">101.6</td><td class="num">10.16</td></tr>
+                <tr><td>L1</td><td class="num">4.125</td><td class="num">104.8</td><td class="num">10.48</td></tr>
+                <tr><td>L2</td><td class="num">4.250</td><td class="num">108.0</td><td class="num">10.80</td></tr>
+                <tr><td>L3</td><td class="num">4.375</td><td class="num">111.1</td><td class="num">11.11</td></tr>
+                <tr><td>L4</td><td class="num">4.500</td><td class="num">114.3</td><td class="num">11.43</td></tr>
+                <tr><td>L5</td><td class="num">4.625</td><td class="num">117.5</td><td class="num">11.75</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <nav class="related" aria-label="관련 계산기">
+          <h2>이어서 확인해보세요</h2>
+          <ul>
+            <li><a href="/racket-guide/"><strong>라켓 선택 가이드</strong><span>그립과 함께 무게·헤드사이즈도 확인해보세요</span></a></li>
+            <li><a href="/"><strong>스트링 텐션 추천 계산기</strong><span>새 라켓엔 텐션도 함께 정해보세요</span></a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="container">
+        <section id="formula">
+          <h2>그립 사이즈는 어떻게 정하나요?</h2>
+          <p>가장 널리 쓰이는 방법은 "자(Ruler Method)"입니다. 손바닥을 편 상태에서 손목과 가까운 굵은 가로 손금부터 약지(넷째손가락) 끝까지 직선 거리를 잽니다. 이 거리가 곧 그립의 원둘레(inch)에 대응하고, 그립 사이즈는 4인치를 기준(L0)으로 ⅛인치(3.175mm)씩 커질 때마다 한 등급씩 올라갑니다 — L0=4인치, L1=4⅛인치, L2=4¼인치, L3=4⅜인치, L4=4½인치, L5=4⅝인치.</p>
+          <p>측정값이 두 등급 사이에 걸치면 작은 쪽을 선택하는 것이 원칙입니다. 그립이 손보다 살짝 작으면 오버그립(그립 위에 감는 얇은 테이프)을 한두 겹 감아 쉽게 키울 수 있지만, 반대로 그립이 너무 크면 전문 스트링샵에서 그립을 깎아내는 개조가 필요해 되돌리기 어렵기 때문입니다.</p>
+          <p>일반적인 경향으로는 성인 남성은 L3(4⅜인치), 성인 여성은 L2(4¼인치) 안팎이 평균이지만, 개인차가 크므로 직접 측정하는 것이 훨씬 정확합니다. 예시로 측정값이 10.8cm(4.25인치)라면 L2와 L3 경계값(4.375인치, 11.11cm)에 못 미치므로 <strong>L2</strong>로 추천합니다.</p>
+        </section>
+
+        <section id="faq">
+          <h2>자주 묻는 질문</h2>
+          <details>
+            <summary>손 치수는 어떻게 재나요?</summary>
+            <div class="details-body">
+              <p>손바닥을 편 상태에서 손바닥 아래쪽 가로 손금(손목과 가까운 굵은 가로선)부터 약지(넷째손가락) 끝까지의 직선 거리를 자로 측정합니다. 이 거리(cm)가 그대로 그립 원둘레에 대응합니다.</p>
+            </div>
+          </details>
+          <details>
+            <summary>두 사이즈 사이에 걸치면 어떤 걸 골라야 하나요?</summary>
+            <div class="details-body">
+              <p>작은 쪽을 선택하는 것이 일반적입니다. 그립이 작으면 오버그립을 감아 쉽게 키울 수 있지만, 큰 그립을 줄이려면 전문적인 개조가 필요해 되돌리기 어렵기 때문입니다.</p>
+            </div>
+          </details>
+        </section>
+
+        <section id="references">
+          <h2>참고 자료·출처</h2>
+          <ul>
+            <li><a href="https://tenniscompanion.org/how-to-select-the-perfect-tennis-racquet-grip-size/" target="_blank" rel="noopener">TennisCompanion — How to Measure & Choose Your Grip Size</a> — 자(Ruler Method) 측정법 참고</li>
+            <li><a href="https://fourtylove.com/find-your-tennis-racket-grip-size-guide/" target="_blank" rel="noopener">FourtyLove — Find Your Tennis Racket Grip Size</a> — L0~L5 사이즈 표 참고</li>
+          </ul>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="cols">
+      <div>
+        <h3>라켓노트</h3>
+        <p>테니스 장비(스트링·그립·라켓) 선택을 구력·스타일에 맞춰 계산하고 안내하는 사이트입니다.</p>
+        <p class="disclaimer">이 사이트의 모든 추천값은 경험칙 기반 참고용이며, 실제 장비 선택·스트링 작업은 담당 스트린저·코치와 상담 후 결정하시기 바랍니다.</p>
+      </div>
+      <div>
+        <h3>계산기</h3>
+        <ul>
+          <li><a href="/">스트링 텐션 추천</a></li>
+          <li><a href="/string-life/">스트링 교체 주기</a></li>
+          <li><a href="/grip-size/">그립 사이즈 추천</a></li>
+          <li><a href="/racket-guide/">라켓 선택 가이드</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>사이트 정보</h3>
+        <ul>
+          <li><a href="/about/">소개</a></li>
+          <li><a href="/contact/">문의</a></li>
+          <li><a href="/privacy/">개인정보처리방침</a></li>
+          <li><a href="/terms/">이용약관</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/rates.js" defer></script>
+  <script src="/assets/js/calc-core.js" defer></script>
+  <script src="/assets/js/calculator.js" defer></script>
+  <script src="/assets/js/sortable-table.js" defer></script>
+</body>
+</html>

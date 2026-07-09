@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>문의 — 라켓노트</title>
+  <meta name="description" content="추천 기준 오류 제보, 신규 계산기 제안을 비롯한 일반적인 문의를 받습니다.">
+  <link rel="canonical" href="https://__DOMAIN__/contact/">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+  <header class="site-header">
+    <div class="inner">
+      <a class="logo" href="/">라켓노트</a>
+      <nav class="gnb" aria-label="주요 메뉴">
+        <ul>
+          <li><a href="/">스트링 텐션</a></li>
+          <li><a href="/string-life/">교체 주기</a></li>
+          <li><a href="/grip-size/">그립 사이즈</a></li>
+          <li><a href="/racket-guide/">라켓 가이드</a></li>
+          <li><a href="/about/">소개</a></li>
+          <li><a href="/contact/" aria-current="page">문의</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <article>
+        <h1>문의하기</h1>
+        <p class="last-updated">최종 수정: 2026년 7월 10일</p>
+        <p>추천 기준 오류 제보(실제와 크게 다르거나 출처가 갱신된 경우), 신규 계산기 제안을 비롯한 일반적인 문의를 받습니다.</p>
+
+        <form class="calc-card" action="https://formsubmit.co/echochip@naver.com" method="POST">
+          <input type="hidden" name="_subject" value="[라켓노트] 문의">
+          <input type="hidden" name="_template" value="table">
+          <div class="field">
+            <label for="email">답변받을 이메일 <span class="req" aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" class="input-tall" required aria-describedby="email-help">
+            <span id="email-help" class="help-text">답변 발송에만 사용하고 6개월 내 파기합니다 (개인정보처리방침 6항)</span>
+          </div>
+          <div class="field">
+            <label for="message">문의 내용 <span class="req" aria-hidden="true">*</span></label>
+            <textarea id="message" name="message" rows="7" required></textarea>
+            <span class="help-text">기준 오류 제보라면 어떤 계산기에서 어떤 값을 넣었는지 함께 적어주시면 빠르게 확인할 수 있습니다</span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg">문의 보내기</button>
+        </form>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="cols">
+      <div>
+        <h3>라켓노트</h3>
+        <p>테니스 장비(스트링·그립·라켓) 선택을 구력·스타일에 맞춰 계산하고 안내하는 사이트입니다.</p>
+        <p class="disclaimer">이 사이트의 모든 추천값은 경험칙 기반 참고용이며, 실제 장비 선택·스트링 작업은 담당 스트린저·코치와 상담 후 결정하시기 바랍니다.</p>
+      </div>
+      <div>
+        <h3>계산기</h3>
+        <ul>
+          <li><a href="/">스트링 텐션 추천</a></li>
+          <li><a href="/string-life/">스트링 교체 주기</a></li>
+          <li><a href="/grip-size/">그립 사이즈 추천</a></li>
+          <li><a href="/racket-guide/">라켓 선택 가이드</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>사이트 정보</h3>
+        <ul>
+          <li><a href="/about/">소개</a></li>
+          <li><a href="/contact/">문의</a></li>
+          <li><a href="/privacy/">개인정보처리방침</a></li>
+          <li><a href="/terms/">이용약관</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
